@@ -1,0 +1,4 @@
+output: -O0 == -O2 == -O3, SHA-256 3bd679456eb107c916fcc146ea1576b35ef0aa704ad3ae591a030475d7634cf8
+-O0: FMA=0 hardware sqrt=0 x87=0 libm=0
+-O2: FMA=0 hardware sqrt=0 x87=0 libm=0
+-O3: FMA=0 hardware sqrt=0 x87=0 libm=0

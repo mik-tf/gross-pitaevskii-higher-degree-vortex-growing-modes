@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Spectral instability and the exact number of growing modes of Gross-Pitaevskii vortices of degree two, three and four"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: "Independent researcher"
+date-released: 2026-12-25
+version: "1.0"
+repository-code: "https://github.com/mik-tf/gross-pitaevskii-higher-degree-vortex-growing-modes"
+license: CC-BY-4.0
+keywords:
+  - Gross-Pitaevskii equation
+  - multiply quantized vortex
+  - spectral instability
+  - Krein signature
+  - Evans function
+  - computer-assisted proof
+  - interval arithmetic

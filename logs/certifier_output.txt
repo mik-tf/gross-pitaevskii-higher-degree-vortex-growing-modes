@@ -1,0 +1,182 @@
+---- degree 2 ----
+A_lo (f ~ A r^d)                   0.1530991028595281 0x1.398c05bea1p-3
+A_hi                               0.15309910285955652 0x1.398c05bea14p-3
+width f at R1                      1.5858370538968103e-07 0x1.548e5064p-23
+tail barrier margin                1.6319763036529196 0x1.a1c932f40948p+0
+tail constant DEL (r^-8)           127.65448662821667 0x1.fe9e31be1f709p+6
+INDEX d=2 m=2: n(L_m) = 1, kernel trivial (start sign 1)
+  conjugate point below            2.5234375 0x1.43p+1
+  W(R1) diag/|p02| s               0.13558945840729411 0x1.15afed0c555c9p-3
+  W(R1) diag/|p02| p               1.369793508475452 0x1.5eaac9912cd7ap+0
+INDEX d=2 m=3: n(L_m) = 0, kernel trivial (start sign 1)
+  W(R1) diag/|p02| s               0.20719021686809339 0x1.a853582bff32dp-3
+  W(R1) diag/|p02| p               1.3790180575782214 0x1.610753d1e453fp+0
+REAL LINE d=2 m=2: no real eigenvalue in [-9/8,9/8]; runs 72
+relative 3-form lower bound        0.02298857932922483 0x1.78a51719a2282p-6
+DISC d=2 m=2
+W0 re                              0.43939658999999998 0x1.c1f12e00187eap-2
+W0 im                              0.002428 0x1.3e3e29307af21p-9
+RHO                                0.0015 0x1.89374bc6a7efap-10
+|D_1| >=                           0.11810590380885835 0x1.e3c304252d562p-4
+|D_0| + higher + ball <=           0.0040050261950734948 0x1.0679308707e11p-8
+D ball radius                      6.0528858497623931e-06 0x1.9633c97e60635p-18
+omega* re (centre)                 0.43939659255599012 0x1.c1f12e2c01dbbp-2
+omega* im (centre)                 0.0024280461564882036 0x1.3e3fb5ababd47p-9
+omega* radius                      8.2492379921242477e-08 0x1.624d54b796606p-24
+ROUCHE: exactly one growing mode in the disc, simple
+---- degree 3 ----
+A_lo (f ~ A r^d)                   0.026183420716787253 0x1.acfd39eb43cp-6
+A_hi                               0.026183420716790806 0x1.acfd39eb44p-6
+width f at R1                      1.9263102890576533e-08 0x1.4af005cp-26
+tail barrier margin                1.5800387977373527 0x1.947d6c32b16e4p+0
+tail constant DEL (r^-8)           145.04261061206 0x1.2215d10ee2854p+7
+INDEX d=3 m=2: n(L_m) = 1, kernel trivial (start sign 1)
+  conjugate point below            4.14453125 0x1.094p+2
+  W(R1) diag/|p02| s               0.12914738203804069 0x1.087e6c31bd3d9p-3
+  W(R1) diag/|p02| p               1.3496658983634566 0x1.5983b44dff5c9p+0
+INDEX d=3 m=3: n(L_m) = 1, kernel trivial (start sign 1)
+  conjugate point below            2.416015625 0x1.354p+1
+  W(R1) diag/|p02| s               0.19426345461291925 0x1.8dd9ff82f6b83p-3
+  W(R1) diag/|p02| p               1.3585813989907747 0x1.5bcbfd959e8acp+0
+INDEX d=3 m=4: n(L_m) = 1, kernel trivial (start sign 1)
+  conjugate point below            4.1484375 0x1.098p+2
+  W(R1) diag/|p02| s               0.2698928455223471 0x1.145eca43c57d5p-2
+  W(R1) diag/|p02| p               1.3711845331448442 0x1.5f05f316a35ccp+0
+INDEX d=3 m=5: n(L_m) = 0, kernel trivial (start sign 1)
+  W(R1) diag/|p02| s               0.34122251728558889 0x1.5d696f819a023p-2
+  W(R1) diag/|p02| p               1.3873762596918302 0x1.632b172e9f8afp+0
+REAL LINE d=3 m=2: no real eigenvalue in [-9/8,9/8]; runs 72
+relative 3-form lower bound        0.026207986999243493 0x1.ad6443c3914f3p-6
+REAL LINE d=3 m=3: no real eigenvalue in [-9/8,9/8]; runs 72
+relative 3-form lower bound        0.0081529560422327237 0x1.0b27f3c8973aap-7
+REAL LINE d=3 m=4: no real eigenvalue in [-9/8,9/8]; runs 72
+relative 3-form lower bound        0.00029766254504642924 0x1.381f2e56e9409p-12
+DISC d=3 m=2
+W0 re                              0.28700331000000001 0x1.25e432192ccccp-2
+W0 im                              0.0021887999999999999 0x1.1ee3f0d5c0915p-9
+RHO                                0.0015 0x1.89374bc6a7efap-10
+|D_1| >=                           0.14425119586310106 0x1.276d2bc520953p-3
+|D_0| + higher + ball <=           0.0083077576742671688 0x1.103a85c1cd1p-7
+D ball radius                      7.0524744820716219e-06 0x1.d94896ca5fda2p-18
+omega* re (centre)                 0.28700331205086888 0x1.25e4323c689ddp-2
+omega* im (centre)                 0.002188799339115536 0x1.1ee3eb2873b08p-9
+omega* radius                      8.3000396544280127e-08 0x1.647be6af2cbep-24
+ROUCHE: exactly one growing mode in the disc, simple
+DISC d=3 m=3
+W0 re                              0.66467790000000004 0x1.5450a965bf778p-1
+W0 im                              0.00056795999999999995 0x1.29c64d00e4ac6p-11
+RHO                                0.00040000000000000002 0x1.a36e2eb1c432dp-12
+|D_1| >=                           0.18024734399101114 0x1.712584fd0edbbp-3
+|D_0| + higher + ball <=           0.0021939927183987776 0x1.1f922df2454a2p-9
+D ball radius                      0.00015540366493617405 0x1.45e7b51315203p-13
+omega* re (centre)                 0.66467790086342426 0x1.5450a96d2a282p-1
+omega* im (centre)                 0.00056796267065673054 0x1.29c6a8c43d007p-11
+omega* radius                      3.5286238419528516e-07 0x1.7ae212d7e6599p-22
+ROUCHE: exactly one growing mode in the disc, simple
+DISC d=3 m=4
+W0 re                              0.24600176000000001 0x1.f7cfc54faae32p-3
+W0 im                              4.5456000000000002e-07 0x1.e814805a785a8p-22
+RHO                                3.9999999999999998e-07 0x1.ad7f29abcaf48p-22
+|D_1| >=                           0.0089082275957229583 0x1.23e7a1182fabep-7
+|D_0| + higher + ball <=           5.18253708786099e-05 0x1.b2be22f289f66p-15
+D ball radius                      1.1094241278626316e-05 0x1.7442ce930c27cp-17
+omega* re (centre)                 0.24600176170193624 0x1.f7cfc58a2546dp-3
+omega* im (centre)                 4.5455540197314557e-07 0x1.e8133ccbc8325p-22
+omega* radius                      4.981751192949676e-10 0x1.11dfea40c3123p-31
+ROUCHE: exactly one growing mode in the disc, simple
+---- degree 4 ----
+A_lo (f ~ A r^d)                   0.0033271734006774523 0x1.b41969e358p-9
+A_hi                               0.003327173400681005 0x1.b41969e35ap-9
+width f at R1                      1.9193541200834829e-08 0x1.49be164p-26
+tail barrier margin                1.5071690269221953 0x1.81d5d4502ccbp+0
+tail constant DEL (r^-8)           946.33730596182875 0x1.d92b2cd77d667p+9
+INDEX d=4 m=2: n(L_m) = 1, kernel trivial (start sign 1)
+  conjugate point below            5.671875 0x1.6bp+2
+  W(R1) diag/|p02| s               0.12649826344012752 0x1.03118583cf229p-3
+  W(R1) diag/|p02| p               1.3207903897532172 0x1.521f51a8dc751p+0
+INDEX d=4 m=3: n(L_m) = 1, kernel trivial (start sign 1)
+  conjugate point below            3.87109375 0x1.ef8p+1
+  W(R1) diag/|p02| s               0.17098328808035868 0x1.5e2c7c73bdd2cp-3
+  W(R1) diag/|p02| p               1.3290809848970131 0x1.543ea6c3de3e8p+0
+INDEX d=4 m=4: n(L_m) = 2, kernel trivial (start sign 1)
+  conjugate point below            2.408203125 0x1.344p+1
+  conjugate point below            6.35546875 0x1.96cp+2
+  W(R1) diag/|p02| s               0.25746661200571996 0x1.07a553d981862p-2
+  W(R1) diag/|p02| p               1.3413028872165496 0x1.575fa042a01dfp+0
+INDEX d=4 m=5: n(L_m) = 1, kernel trivial (start sign 1)
+  conjugate point below            3.87109375 0x1.ef8p+1
+  W(R1) diag/|p02| s               0.32383188696727172 0x1.4b9a960fb4a26p-2
+  W(R1) diag/|p02| p               1.3569734901024126 0x1.5b629d5987623p+0
+INDEX d=4 m=6: n(L_m) = 1, kernel trivial (start sign 1)
+  conjugate point below            5.69140625 0x1.6c4p+2
+  W(R1) diag/|p02| s               0.39758905622148577 0x1.972195e6e009ap-2
+  W(R1) diag/|p02| p               1.3763926286317165 0x1.605b446e6dbfp+0
+INDEX d=4 m=7: n(L_m) = 0, kernel trivial (start sign 1)
+  W(R1) diag/|p02| s               0.46922526290989586 0x1.e07c965a9eb98p-2
+  W(R1) diag/|p02| p               1.3992706892002531 0x1.66369a985dd0dp+0
+REAL LINE d=4 m=2: no real eigenvalue in [-9/8,9/8]; runs 72
+relative 3-form lower bound        0.083006998692234921 0x1.53ff258b8e647p-4
+REAL LINE d=4 m=3: no real eigenvalue in [-9/8,9/8]; runs 72
+relative 3-form lower bound        0.010360378898452066 0x1.537d284581afp-7
+REAL LINE d=4 m=4: no real eigenvalue in [-9/8,9/8]; runs 72
+relative 3-form lower bound        0.0015784152935514404 0x1.9dc5a842e08a3p-10
+REAL LINE d=4 m=5: no real eigenvalue in [-9/8,9/8]; runs 74
+relative 3-form lower bound        2.6996138353216352e-05 0x1.c4eb88063fccep-16
+REAL LINE d=4 m=6: no real eigenvalue in [-9/8,9/8]; runs 72
+relative 3-form lower bound        8.3073889687975766e-05 0x1.5c6fe8eb4bf1p-14
+DISC d=4 m=2
+W0 re                              0.21378189 0x1.b5d3479037703p-3
+W0 im                              0.0018339999999999999 0x1.e0c5a8155d5f5p-10
+RHO                                0.0015 0x1.89374bc6a7efap-10
+|D_1| >=                           0.071305575107702773 0x1.24115091c2c92p-4
+|D_0| + higher + ball <=           0.0064270762156587351 0x1.a5347227b8275p-8
+D ball radius                      1.3705535961603781e-05 0x1.cbe1a84f32ef6p-17
+omega* re (centre)                 0.21378189575210949 0x1.b5d34855db874p-3
+omega* im (centre)                 0.0018340209436041993 0x1.e0c70fe44f63bp-10
+omega* radius                      3.5305263216471061e-07 0x1.7b165e5aa2fbcp-22
+ROUCHE: exactly one growing mode in the disc, simple
+DISC d=4 m=3
+W0 re                              0.49946435 0x1.ff7395231253cp-2
+W0 im                              0.00076928000000000001 0x1.935303881fc9ap-11
+RHO                                0.00059999999999999995 0x1.3a92a30553261p-11
+|D_1| >=                           0.22119270995408483 0x1.c500aefaee675p-3
+|D_0| + higher + ball <=           0.0026714919120842165 0x1.5e2864c9b138bp-9
+D ball radius                      8.5879852870746027e-05 0x1.6834ca34ad4cap-14
+omega* re (centre)                 0.49946435102199305 0x1.ff739534a119ap-2
+omega* im (centre)                 0.00076927992887148905 0x1.93530116789ebp-11
+omega* radius                      2.3854516838637394e-07 0x1.0022cbedd2d9p-22
+ROUCHE: exactly one growing mode in the disc, simple
+DISC d=4 m=4
+W0 re                              0.78059573999999998 0x1.8faa3ead64d29p-1
+W0 im                              0.00011775 0x1.ede1198aeb80fp-14
+RHO                                9.0000000000000006e-05 0x1.797cc39ffd60fp-14
+|D_1| >=                           0.32151784558953445 0x1.493bf95f8cbap-2
+|D_0| + higher + ball <=           0.00086152215309169382 0x1.c3af8bc74997p-11
+D ball radius                      0.00039699222870478301 0x1.a046ca398fd7fp-12
+omega* re (centre)                 0.78059574480830318 0x1.8faa3ed6b264ap-1
+omega* im (centre)                 0.00011775245050459861 0x1.ede3bb21d9e47p-14
+omega* radius                      1.1143415552783696e-07 0x1.de9b2654fbf47p-24
+ROUCHE: exactly one growing mode in the disc, simple
+DISC d=4 m=4
+W0 re                              0.13207326320000001 0x1.0e7c6d50f5c2cp-3
+W0 im                              6.423e-08 0x1.13dda1c10e5d5p-24
+RHO                                2e-08 0x1.5798ee2308c3ap-26
+|D_1| >=                           8.1741218847624486e-05 0x1.56d8f725dbe32p-14
+|D_0| + higher + ball <=           4.8125981693180594e-05 0x1.93b5c23c21facp-15
+D ball radius                      4.6175574771893238e-05 0x1.83594ab0c288fp-15
+omega* re (centre)                 0.13207326273356915 0x1.0e7c6d40eefddp-3
+omega* im (centre)                 6.423326335411085e-08 0x1.13e1384e80782p-24
+omega* radius                      1.1298025545744551e-08 0x1.84327bd1a4a8dp-27
+ROUCHE: exactly one growing mode in the disc, simple
+DISC d=4 m=5
+W0 re                              0.48564106000000001 0x1.f14be3d92dd93p-2
+W0 im                              1.3263999999999999e-06 0x1.640d8391be859p-20
+RHO                                1.1999999999999999e-06 0x1.421f5f40d8376p-20
+|D_1| >=                           0.038578577926972391 0x1.3c092450b899p-5
+|D_0| + higher + ball <=           0.00031135419364468228 0x1.467a81444e6ebp-12
+D ball radius                      0.00013408785585219594 0x1.1933de94e5b78p-13
+omega* re (centre)                 0.48564106468062446 0x1.f14be4299773dp-2
+omega* im (centre)                 1.3264131650851987e-06 0x1.640e6b2c045b8p-20
+omega* radius                      4.1711999075846604e-09 0x1.1ea4865977ec3p-28
+ROUCHE: exactly one growing mode in the disc, simple
+CERTIFIED: all 29 jobs

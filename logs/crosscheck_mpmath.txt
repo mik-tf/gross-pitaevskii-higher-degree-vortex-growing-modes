@@ -1,0 +1,26 @@
+index    ok   d=2 m=2 conjugate points ['2.52113056344576'], certified upper ends [2.5234375]
+index    ok   d=2 m=3 conjugate points [], certified upper ends []
+index    ok   d=3 m=2 conjugate points ['4.14169171228749'], certified upper ends [4.14453125]
+index    ok   d=3 m=3 conjugate points ['2.41295832126476'], certified upper ends [2.416015625]
+index    ok   d=3 m=4 conjugate points ['4.14527595535783'], certified upper ends [4.1484375]
+index    ok   d=3 m=5 conjugate points [], certified upper ends []
+index    ok   d=4 m=2 conjugate points ['5.66878371894917'], certified upper ends [5.671875]
+index    ok   d=4 m=3 conjugate points ['3.86748611496862'], certified upper ends [3.87109375]
+index    ok   d=4 m=4 conjugate points ['2.40524826916657', '6.35213240526625'], certified upper ends [2.408203125, 6.35546875]
+index    ok   d=4 m=5 conjugate points ['3.86750956254141'], certified upper ends [3.87109375]
+index    ok   d=4 m=6 conjugate points ['5.68785948709424'], certified upper ends [5.69140625]
+index    ok   d=4 m=7 conjugate points [], certified upper ends []
+mode     ok   d=2 m=2 omega = 0.43939659219185035533 + 0.002428045995398795 i   inside certified disc, offset/radius = 0.00483
+mode     ok   d=3 m=2 omega = 0.28700331197324239605 + 0.002188801697959545 i   inside certified disc, offset/radius = 0.0284
+mode     ok   d=3 m=3 omega = 0.66467790081714581132 + 0.0005679624539897042 i   inside certified disc, offset/radius = 0.000628
+mode     ok   d=3 m=4 omega = 0.24600176171028892431 + 4.545556814576107e-7 i   inside certified disc, offset/radius = 0.0168
+mode     ok   d=4 m=2 omega = 0.21378191009317505852 + 0.001834034241183174 i   inside certified disc, offset/radius = 0.0554
+mode     ok   d=4 m=3 omega = 0.49946434945631520224 + 0.0007692820613254907 i   inside certified disc, offset/radius = 0.0111
+mode     ok   d=4 m=4 omega = 0.13207326317699686116 + 6.423345392805188e-8 i   inside certified disc, offset/radius = 0.0392
+mode     ok   d=4 m=4 omega = 0.78059574458947402684 + 0.0001177523474434311 i   inside certified disc, offset/radius = 0.00217
+mode     ok   d=4 m=5 omega = 0.48564106469859753925 + 1.326417603057482e-6 i   inside certified disc, offset/radius = 0.00444
+mode     ok   d=4 m=6 omega = 0.15187367542761988079 + 3.30893552168024e-12 i   (no certified disc)
+profile  ok   d=2 A = 0.1530991028595393214188499 in [0.1530991028595281, 0.15309910285955652]
+profile  ok   d=3 A = 0.02618342071678847144942533 in [0.026183420716787253, 0.026183420716790806]
+profile  ok   d=4 A = 0.00332717340067914249358559 in [0.0033271734006774523, 0.003327173400681005]
+25 checks, 0 violations

@@ -1,0 +1,32 @@
+{
+  "title": "Spectral instability and the exact number of growing modes of Gross-Pitaevskii vortices of degree two, three and four",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p>A computer-assisted proof that the vortices of degree 2, 3 and 4 of the Gross-Pitaevskii equation on the whole plane have exactly 1, 3 and 6 growing modes, with certified locations for nine of the ten. The result concerns the linearized equation.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Gross-Pitaevskii equation",
+    "multiply quantized vortex",
+    "spectral instability",
+    "Krein signature",
+    "Evans function",
+    "computer-assisted proof",
+    "interval arithmetic"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/gross-pitaevskii-higher-degree-vortex-growing-modes",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ]
+}
