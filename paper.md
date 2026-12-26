@@ -2,7 +2,7 @@
 title: "Spectral instability and the exact number of growing modes of Gross-Pitaevskii vortices of degree two, three and four"
 author: "Michaël Perreault"
 description: "A computer-assisted proof that the vortices of degree 2, 3 and 4 of the Gross-Pitaevskii equation on the whole plane have exactly 1, 3 and 6 growing modes, with certified locations for nine of the ten."
-date: "2026-12-25"
+date: "2026-12-26"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -28,7 +28,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Gross-Pitaevskii equation, multiply quantized vortex, spectral instability, Krein signature, Evans function, computer-assisted proof.
 
-*Version 1.0, 2026-12-25. CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-26. DOI: [10.5281/zenodo.25643728](https://doi.org/10.5281/zenodo.25643728). CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -527,7 +527,7 @@ For $d\ge5$ Theorem \ref{thm.index} applies without change. The form of the answ
 
 # Code and data {#sec.code .unnumbered}
 
-The code and data are archived at https://github.com/mik-tf/gross-pitaevskii-higher-degree-vortex-growing-modes; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/gross-pitaevskii-higher-degree-vortex-growing-modes (DOI: 10.5281/zenodo.25643728).
 
 The program, the scripts, the logs and the build record are in the `code` and `logs` directories that accompany this paper. The command `bash code/run_checks.sh first out` rebuilds the certifier three times, compares the outputs and checks them against the log. The commands with `red` and `second` in place of `first` run the damaged programs and the second program.
 

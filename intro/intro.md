@@ -2,7 +2,7 @@
 title: 'In how many ways can a triple whirlpool fall apart? An introduction to a computer-assisted proof'
 description: "An introduction, almost without equations, to a computer-assisted proof that counts the growing disturbances of the vortices of degree two, three and four of the Gross-Pitaevskii equation."
 author: "Michaël Perreault"
-date: "2026-12-25"
+date: "2026-12-26"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -23,7 +23,7 @@ header-includes:
 
 **Keywords.** superfluid; quantized vortex; instability; computer-assisted proof; interval arithmetic; introductory text.
 
-*Version 1.0, 2026-12-25. CC BY 4.0.*
+*Version 1.0.1, 2026-12-26. DOI: [10.5281/zenodo.25643728](https://doi.org/10.5281/zenodo.25643728). CC BY 4.0.*
 
 # Whirlpools with a number {#sec.whirlpools .unnumbered}
 
